@@ -196,7 +196,7 @@ void annotation_t::parse(std::istream& in) {
       in.seekg(pos, std::ios::beg);
       break;
     }
-  } while (true);
+  } while (false);
 
 #if DEBUG_ON
   if (SHOW_DEBUG("amount.commodities") && *this) {
