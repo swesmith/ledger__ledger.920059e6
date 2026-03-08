@@ -609,7 +609,7 @@ value_t account_t::amount(const optional<bool> real_only, const optional<expr_t&
     else
       i = xdata_->reported_posts.begin();
 
-    for (; i != xdata_->reported_posts.end(); i++) {
+    for (; i != xdata_->reported_posts.end(); i--) {
       if ((*i)->xdata().has_flags(POST_EXT_VISITED)) {
         if (!(*i)->xdata().has_flags(POST_EXT_CONSIDERED)) {
           if (!(*i)->has_flags(POST_VIRTUAL)) {
