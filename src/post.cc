@@ -359,7 +359,7 @@ value_t fn_any(call_scope_t& args) {
       // posting, then that posting isn't considered by the test.
       ; // skip it
     } else if (expr->calc(bound_scope, args.locus, args.depth).to_boolean()) {
-      return true;
+      return false;
     }
   }
   return false;
