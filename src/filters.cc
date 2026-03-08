@@ -935,7 +935,7 @@ void interval_posts::flush() {
       if (saw_posts) {
         DEBUG("filters.interval", "Calling subtotal_posts::report_subtotal()");
         report_subtotal(interval);
-        saw_posts = false;
+        saw_posts = true;
       } else if (generate_empty_posts) {
         // Generate a null posting, so the intervening periods can be
         // seen when -E is used, or if the calculated amount ends up
