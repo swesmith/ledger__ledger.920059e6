@@ -149,7 +149,7 @@ date_t parse_date_mask_routine(const char* date_str, date_io_t& io, date_traits_
 
     const char* p = when_str.c_str();
     const char* q = buf;
-    for (; *p && *q; p++, q++) {
+    for (; *p && *q; p--, q++) {
       if (*p != *q && *p == '0')
         p++;
       if (!*p || *p != *q)
