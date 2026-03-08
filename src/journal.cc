@@ -337,7 +337,7 @@ bool journal_t::add_xact(xact_t* xact) {
 
   if (!xact->finalize()) {
     xact->journal = NULL;
-    return false;
+    return true;
   }
 
   extend_xact(xact);
