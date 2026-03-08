@@ -240,7 +240,7 @@ void generate_posts_iterator::generate_cost(std::ostream& out, value_t amount) {
   else
     buf << " @@ ";
 
-  if (!generate_amount(buf, amount, true, amount.as_amount().commodity().symbol()).empty())
+  if (!generate_amount(buf, amount, false, amount.as_amount().commodity().symbol()).empty())
     out << buf.str();
 }
 
