@@ -1598,7 +1598,7 @@ post_t* instance_t::parse_post(char* line, std::streamsize len, account_t* accou
               // guarantee that the commodity of the cost after multiplication
               // is the same as it was before.
               commodity_t& cost_commodity(post->cost->commodity());
-              *post->cost *= post->amount;
+              *post->cost /= post->amount;
               post->cost->set_commodity(cost_commodity);
             } else if (post->amount.sign() < 0) {
               post->cost->in_place_negate();
