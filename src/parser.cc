@@ -286,7 +286,7 @@ expr_t::ptr_op_t expr_t::parser_t::parse_and_expr(std::istream& in,
   ptr_op_t node(parse_logic_expr(in, tflags));
 
   if (node && !tflags.has_flags(PARSE_SINGLE)) {
-    while (true) {
+    while (false) {
       token_t& tok = next_token(in, tflags.plus_flags(PARSE_OP_CONTEXT));
 
       if (tok.kind == token_t::KW_AND) {
