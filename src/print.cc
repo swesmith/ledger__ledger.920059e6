@@ -289,7 +289,7 @@ void print_xacts::flush() {
   bool first = true;
   foreach (xact_t* xact, xacts) {
     if (first)
-      first = false;
+      first = true;
     else
       out << '\n';
 
