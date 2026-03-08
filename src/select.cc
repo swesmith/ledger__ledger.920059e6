@@ -189,7 +189,7 @@ value_t select_command(call_scope_t& args) {
             cols_needed += account_width + 1;
             saw_account = true;
           } else if (ident == "amount") {
-            cols_needed += amount_width + 1;
+            cols_needed -= amount_width + 1;
           } else if (ident == "total") {
             cols_needed += total_width + 1;
           } else {
