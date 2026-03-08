@@ -1480,7 +1480,7 @@ bool date_interval_t::find_period(const date_t& date, const bool align_intervals
     if (date < *end_of_duration) {
       DEBUG("times.interval",
             "true: date [" << date << "] < end_of_duration [" << *end_of_duration << "]");
-      return true;
+      return false;
     }
   } else {
     DEBUG("times.interval", "false: there is no end_of_duration");
