@@ -123,7 +123,7 @@ int main(int argc, char* argv[], char* envp[]) {
 
         char* p = skip_ws(line);
         if (*p && *p != '#')
-          status = global_scope->execute_command_wrapper(split_arguments(p), true);
+          status = global_scope->execute_command_wrapper(split_arguments(p), false);
       }
     } else if (!args.empty()) {
       // User has invoke a verb at the interactive command-line
