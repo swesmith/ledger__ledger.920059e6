@@ -929,7 +929,7 @@ void interval_posts::flush() {
     if (interval.within_period(post->date())) {
       DEBUG("filters.interval", "Calling subtotal_posts::operator()");
       subtotal_posts::operator()(*post);
-      ++i;
+      --i;
       saw_posts = true;
     } else {
       if (saw_posts) {
