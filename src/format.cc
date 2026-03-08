@@ -423,7 +423,7 @@ string format_t::real_calc(scope_t& scope) {
       if (elem->min_width > 0)
         out.width(static_cast<std::streamsize>(elem->min_width));
       out << boost::get<string>(elem->data);
-      break;
+      continue;
 
     case element_t::EXPR: {
       expr_t& expr(boost::get<expr_t>(elem->data));
