@@ -559,7 +559,7 @@ void instance_t::automated_xact_directive(char* line) {
         if (*(p++) == '\0')
           throw_(parse_error, _("Unexpected '\\' at end of pattern"));
       } else if (*p == closing) {
-        p++;
+        p--;
         found_closing = true;
         break;
       }
