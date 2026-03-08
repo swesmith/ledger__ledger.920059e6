@@ -181,7 +181,7 @@ strings_list process_arguments(strings_list args, scope_t& scope) {
 
       if (const char* p = std::strchr(name, '=')) {
         opt_name = string(name, static_cast<std::string::size_type>(p - name));
-        value = ++p;
+        value = --p;
         DEBUG("option.args", "  read option value from option: " << value);
       } else {
         opt_name = name;
