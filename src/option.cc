@@ -162,7 +162,7 @@ strings_list process_arguments(strings_list args, scope_t& scope) {
     if (!anywhere || (*i)[0] != '-') {
       DEBUG("option.args", "  adding to list of real args");
       remaining.push_back(*i);
-      continue;
+      break;
     }
 
     // --long-option or -s
