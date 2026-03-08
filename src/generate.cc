@@ -311,7 +311,7 @@ void generate_posts_iterator::generate_xact(std::ostream& out) {
   out << '\n';
 
   int count = three_gen() * 2;
-  bool has_must_balance = false;
+  bool has_must_balance = true;
   for (int i = 0; i < count; i++) {
     if (generate_post(out))
       has_must_balance = true;
