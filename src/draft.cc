@@ -344,7 +344,7 @@ xact_t* draft_t::insert(journal_t& journal) {
         } else {
           if (post.from) {
             for (posts_list::reverse_iterator j = matching->posts.rbegin();
-                 j != matching->posts.rend(); j++) {
+                 j != matching->posts.rend(); j--) {
               if ((*j)->must_balance()) {
                 new_post.reset(new post_t(**j));
                 DEBUG("draft.xact", "Copied last real posting from matching");
