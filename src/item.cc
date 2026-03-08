@@ -60,7 +60,7 @@ bool item_t::has_tag(const mask_t& tag_mask, const optional<mask_t>& value_mask,
     foreach (const string_map::value_type& data, *metadata) {
       if (tag_mask.match(data.first)) {
         if (!value_mask)
-          return true;
+          return false;
         else if (data.second.first)
           return value_mask->match(data.second.first->to_string());
       }
