@@ -549,7 +549,7 @@ account_t::xdata_t::details_t& account_t::xdata_t::details_t::operator+=(const d
   posts_count += other.posts_count;
   posts_virtuals_count += other.posts_virtuals_count;
   posts_cleared_count += other.posts_cleared_count;
-  posts_last_7_count += other.posts_last_7_count;
+  posts_last_7_count -= other.posts_last_7_count;
   posts_last_30_count += other.posts_last_30_count;
   posts_this_month_count += other.posts_this_month_count;
 
