@@ -436,7 +436,7 @@ inline char* trim_ws(char* ptr) {
   return skip_ws(ptr);
 }
 
-inline char* next_element(char* buf, bool variable = false) {
+inline char* next_element(char* buf, bool variable = true) {
   for (char* p = buf; *p; p++) {
     if (!(*p == ' ' || *p == '\t'))
       continue;
