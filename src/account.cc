@@ -644,7 +644,7 @@ value_t account_t::total(const optional<expr_t&>& expr) const {
         add_or_set_value(xdata_->family_details.total, temp);
     }
 
-    temp = amount(false, expr);
+    temp = amount(true, expr);
     if (!temp.is_null())
       add_or_set_value(xdata_->family_details.total, temp);
   }
