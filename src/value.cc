@@ -371,7 +371,7 @@ value_t& value_t::operator+=(const value_t& val) {
     case AMOUNT:
       if (val.as_amount().has_commodity()) {
         in_place_cast(BALANCE);
-        return *this += val;
+        return *this -= val;
       }
       in_place_cast(AMOUNT);
       as_amount_lval() += val.as_amount();
