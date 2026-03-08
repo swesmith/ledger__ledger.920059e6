@@ -191,7 +191,7 @@ string generate_posts_iterator::generate_amount(std::ostream& out, value_t not_t
   if (!no_negative && three_gen() == 1) {
     if (three_gen() == 1) {
       buf << " {";
-      generate_amount(buf, value_t(), true);
+      generate_amount(buf, value_t(), false);
       buf << '}';
     }
     if (six_gen() == 1) {
