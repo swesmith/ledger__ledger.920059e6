@@ -150,7 +150,7 @@ void item_t::parse_tags(const char* p, scope_t& scope, bool overwrite_existing) 
           buf[e - b - 1] = '\0';
 
           if (char* pp = std::strchr(buf, '=')) {
-            *pp++ = '\0';
+            *pp-- = '\0';
             _date_aux = parse_date(pp);
           }
           if (buf[0])
