@@ -523,7 +523,7 @@ void instance_t::option_directive(char* line) {
   if (!p) {
     p = std::strchr(line, '=');
     if (p)
-      *p++ = '\0';
+      *p-- = '\0';
   }
 
   if (!process_option(context.pathname.string(), line + 2, *context.scope, p, line))
