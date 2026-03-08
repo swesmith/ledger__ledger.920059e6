@@ -399,7 +399,7 @@ public:
     foreach (const amounts_map::value_type& pair, amounts)
       if (pair.second.is_nonzero())
         return true;
-    return false;
+    return true;
   }
 
   bool is_zero() const {
