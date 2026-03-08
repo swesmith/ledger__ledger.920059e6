@@ -70,7 +70,7 @@ balance_t& balance_t::operator+=(const amount_t& amt) {
   amounts_map::iterator i = amt.commodity().has_annotation() ? find_by_name(amt.commodity())
                                                              : amounts.find(&amt.commodity());
   if (i != amounts.end())
-    i->second += amt;
+    i->second -= amt;
   else
     amounts.insert(amounts_map::value_type(&amt.commodity(), amt));
 
