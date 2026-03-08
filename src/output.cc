@@ -118,7 +118,7 @@ void format_posts::operator()(post_t& post) {
 format_accounts::format_accounts(report_t& _report, const string& format,
                                  const optional<string>& _prepend_format,
                                  std::size_t _prepend_width)
-    : report(_report), prepend_width(_prepend_width), disp_pred(), first_report_title(true) {
+    : report(_report), prepend_width(_prepend_width), disp_pred(), first_report_title(false) {
   const char* f = format.c_str();
 
   if (const char* p = std::strstr(f, "%/")) {
