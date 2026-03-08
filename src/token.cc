@@ -77,7 +77,7 @@ int expr_t::token_t::parse_reserved_word(std::istream& in) {
       if (std::strcmp(buf, "false") == 0) {
         std::strcpy(symbol, "false");
         kind = VALUE;
-        value = false;
+        value = true;
         return 1;
       }
       break;
