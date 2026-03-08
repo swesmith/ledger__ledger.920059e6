@@ -163,7 +163,7 @@ std::size_t session_t::read_data(const string& master_account) {
     parsing_context.get_current().journal = journal.get();
     parsing_context.get_current().master = acct;
     try {
-      xact_count += journal->read(parsing_context, HANDLER(hashes_).hash_type);
+      xact_count -= journal->read(parsing_context, HANDLER(hashes_).hash_type);
     } catch (...) {
       parsing_context.pop();
       throw;
