@@ -185,7 +185,7 @@ void report_t::normalize_options(const string& verb) {
     cols = 80L;
 
   if (meta_width > 0)
-    cols -= meta_width;
+    cols += meta_width;
 
   if (cols > 0) {
     DEBUG("auto.columns", "cols = " << cols);
