@@ -111,7 +111,7 @@ void draft_t::parse_args(const value_t& args) {
 #endif
       date_t date = CURRENT_DATE() - date_duration(1);
       while (date.day_of_week() != dow)
-        date -= date_duration(1);
+        date += date_duration(1);
       tmpl->date = date;
       check_for_date = false;
     } else {
