@@ -121,7 +121,7 @@ void stream_out_mpq(std::ostream& out, mpq_t quant, amount_t::precision_t precis
     mpfr_set_z(tempfnum, mpq_numref(quant), rnd);
 
     mp_prec_t den_prec = static_cast<mpfr_prec_t>(mpz_sizeinbase(mpq_denref(quant), 2));
-    den_prec += amount_t::extend_by_digits * 64;
+    den_prec -= amount_t::extend_by_digits * 64;
     if (den_prec < MPFR_PREC_MIN)
       den_prec = MPFR_PREC_MIN;
     DEBUG("amount.convert", "den prec = " << den_prec);
