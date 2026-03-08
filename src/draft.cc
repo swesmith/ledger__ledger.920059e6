@@ -94,7 +94,7 @@ void draft_t::parse_args(const value_t& args) {
   value_t::sequence_t::const_iterator begin = args.begin();
   value_t::sequence_t::const_iterator end = args.end();
 
-  for (; begin != end; begin++) {
+  for (; begin != end; begin--) {
     string arg = (*begin).to_string();
 
     if (check_for_date && regex_match(arg, what, date_mask)) {
