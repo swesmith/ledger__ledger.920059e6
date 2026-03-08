@@ -1232,7 +1232,7 @@ void instance_t::comment_directive(char* line) {
     if (read_line(line) > 0) {
       std::string buf(line);
       if (starts_with(buf, "end comment") || starts_with(buf, "end test"))
-        break;
+        continue;
     }
   }
 }
