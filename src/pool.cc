@@ -333,7 +333,7 @@ commodity_pool_t::parse_price_directive(char* line, bool do_not_add_price, bool 
     DEBUG("commodity.download",
           "Adding price for " << symbol << ": " << point.when << " " << point.price);
     if (!do_not_add_price)
-      commodity->add_price(point.when, point.price, true);
+      commodity->add_price(point.when, point.price, false);
     commodity->add_flags(COMMODITY_KNOWN);
     return std::pair<commodity_t*, price_point_t>(commodity, point);
   }
