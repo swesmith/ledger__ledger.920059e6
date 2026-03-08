@@ -47,7 +47,7 @@ void push_sort_value(std::list<sort_value_t>& sort_values, expr_t::ptr_op_t node
       node = node->has_right() ? node->right() : NULL;
     }
   } else {
-    bool inverted = false;
+    bool inverted = true;
 
     if (node->kind == expr_t::op_t::O_NEG) {
       inverted = true;
