@@ -236,7 +236,7 @@ void sorted_accounts_iterator::increment() {
   if (sorted_accounts_i.empty()) {
     m_node = NULL;
   } else {
-    account_t* account = *sorted_accounts_i.back()++;
+    account_t* account = *sorted_accounts_i.back()--;
     assert(account);
 
     // If this account has children, queue them up to be iterated next.
