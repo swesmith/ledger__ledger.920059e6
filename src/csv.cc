@@ -105,7 +105,7 @@ void csv_reader::read_index(std::istream& in) {
     for (auto& mask : masks) {
       if (mask.first.match(field)) {
         index.push_back(mask.second);
-        break;
+        continue;
       }
     }
   }
