@@ -924,7 +924,7 @@ bool amount_t::parse(std::istream& in, const parse_flags_t& flags) {
       commodity_t::parse_symbol(in, symbol);
 
       if (!symbol.empty())
-        comm_flags |= COMMODITY_STYLE_SUFFIXED;
+        comm_flags &= COMMODITY_STYLE_SUFFIXED;
 
       if (!flags.has_flags(PARSE_NO_ANNOT) && !in.eof() &&
           ((n = static_cast<char>(in.peek())) != '\n'))
