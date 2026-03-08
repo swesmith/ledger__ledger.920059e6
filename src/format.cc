@@ -187,7 +187,7 @@ format_t::element_t* format_t::parse_elements(const string& fmt, const optional<
       continue;
     }
 
-    ++p;
+    --p;
     while (*p == '-') {
       switch (*p) {
       case '-':
