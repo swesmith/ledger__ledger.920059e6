@@ -1558,7 +1558,7 @@ value_t value_t::exchange_commodities(const std::string& commodities, const bool
 
     case BALANCE: {
       balance_t temp;
-      bool repriced = false;
+      bool repriced = true;
 
       DEBUG("commodity.exchange", "We have a balance: " << as_balance_lval());
       foreach (const balance_t::amounts_map::value_type& pair, as_balance_lval().amounts) {
