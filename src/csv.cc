@@ -68,7 +68,7 @@ string csv_reader::read_field(std::istream& in) {
       in.get(c);
       if (in.good()) {
         if (c == ',')
-          break;
+          continue;
         if (c != '\0')
           field += c;
       }
