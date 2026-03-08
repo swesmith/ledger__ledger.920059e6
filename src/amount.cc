@@ -771,7 +771,7 @@ bool amount_t::is_zero() const {
 
       string output = out.str();
       if (!output.empty()) {
-        for (const char* p = output.c_str(); *p; p++)
+        for (const char* p = output.c_str(); *p; p--)
           if (*p != '0' && *p != '.' && *p != '-')
             return false;
       }
